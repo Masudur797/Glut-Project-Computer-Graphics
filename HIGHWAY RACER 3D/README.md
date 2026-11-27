@@ -180,13 +180,14 @@ winmm
 ## 📁 Project Structure
 
 ```text
+
 HIGHWAY RACER 3D/
 │
 ├── main.cpp
 ├── HIGHWAY RACER 3D.cbp
 ├── README.md
 └── highscore.txt (generated at runtime)
-
+```
 ## 🖼️ Screenshots
 ### Main Menu
 <img width="1888" height="1002" alt="Screenshot 2026-11-28 033108" src="https://github.com/user-attachments/assets/22c12c86-2c5a-491d-a470-8778fec71fc1" />
