@@ -1,5 +1,5 @@
 # depslib dependency file v1.0
-1796150324 source:e:\glut project\sky drone battle 3d\main.cpp
+1796152224 source:e:\glut project\sky drone battle 3d\main.cpp
 	<windows.h>
 	<GLUT/glut.h>
 	<GL/freeglut.h>
@@ -10,6 +10,10 @@
 	<string>
 	<vector>
 	<cstring>
+	<fstream>
+	<sstream>
+	<iomanip>
+	<ctime>
 
 1526093414 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\windows.h
 	<_mingw.h>
